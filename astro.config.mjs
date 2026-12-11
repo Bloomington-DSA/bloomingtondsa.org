@@ -30,6 +30,7 @@ export default defineConfig({
 				"/shirt": "https://actionnetwork.org/fundraising/donate-to-bloomington-dsa-to-receive-a-t-shirt",
 				"/pdfs/Bloomington+DSA+2027+Voter+Guide.pdf": "/pdfs/Bloomington%20DSA%202027%20Voter%20Guide.pdf",
 				"/housing-survey": "https://docs.google.com/forms/d/e/1FAIpQLSfhSBC78cnQ1JSF_A5TSlSolqjnuKbwU0uoEN-L-kF45IXgCw/viewform",
+				"/ewoc": "https://workerorganizing.org/training/fundamentals/",
 		},
 
 	site: 'https://bloomingtondsa.org',
